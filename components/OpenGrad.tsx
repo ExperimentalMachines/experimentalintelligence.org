@@ -34,7 +34,9 @@ export default function OpenGrad() {
             refuses nothing, so those drops are lost ability rather than refusals. Two gaps carry a caveat about the
             token limit. On IFEval, 47 base and 67 SFT answers of 541 hit it, and no interval was computed. The MMLU-Pro
             gap is a point estimate that lies between 6.4 and 33.1 points depending on how its truncated answers
-            resolve. DPO on top of SFT changed every score by under one point.
+            resolve. DPO on top of SFT changed every score by under one point, which is why the study page, measuring
+            the promoted checkpoint after DPO, gives the 8-shot GSM8K drop as 14.9 points (70.4% to 55.5%) where this
+            chart, measuring after SFT, shows 14.1.
           </p>
         </div>
 
